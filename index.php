@@ -1,16 +1,49 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-br">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
+    <title>Cadastro</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 
 <body>
-    <h1>Hello, world!</h1>
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <h1>Cadastro</h1>
+                <form action="cadastro_scipt.php" method="POST">
+                    <div class="form-group mb-3">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" class="form-control" name="nome">
+                    </div>
+                    <div class="form-group mb-3">
+                        <label for="endereco">Endereço</label>
+                        <input type="text" class="form-control" name="endereco">
+                    </div>
+                    <div class="form-group mb-3">
+                        <label for="telefone">Telefone</label>
+                        <input type="text" class="form-control" name="telefone">
+                    </div>
+                    <div class="form-group mb-3">
+                        <label for="email">E-mail</label>
+                        <input type="email" class="form-control" name="email">
+                    </div>
+                    <div class="form-group mb-3">
+                        <label for="email">Data de nascimento</label>
+                        <input type="date" class="form-control" name="dtnasc">
+                    </div>
+                    <div class="form-group mb-3">
+                        <input type="submit" class="btn btn-success">
+                    </div>     
+                </form>
+            </div>
+        </div>
+    </div>
+
+
 
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
         integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
